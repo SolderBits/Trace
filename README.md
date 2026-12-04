@@ -31,3 +31,9 @@ While working on one of my project,I realized how useful it would be to have one
 
 ![P4](PHOTOS/P4.png)
 
+## BOM
+
+| Item | Service | Link | Price |
+|---|---|---|---:|
+| TRACE RP2040 Logic Analyzer | PCB and PCBA | [JLCPCB](https://jlcpcb.com) | 104.47 |
+
