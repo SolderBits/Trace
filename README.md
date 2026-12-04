@@ -23,8 +23,7 @@ While working on one of my project,I realized how useful it would be to have one
 
 
 ## PCB
-
-![P1](images/P1.png)
+![P1](PHOTOS/P1.png)
 
 
 
