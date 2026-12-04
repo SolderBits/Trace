@@ -19,7 +19,7 @@ While working on one of my project,I realized how useful it would be to have one
 - Planned pulseView compatibility
 
 ## Schematics
-
+![S1](PHOTOS/S1.png)
 
 
 ## PCB
