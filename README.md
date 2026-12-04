@@ -25,5 +25,9 @@ While working on one of my project,I realized how useful it would be to have one
 ## PCB
 ![P1](PHOTOS/P1.png)
 
+[P2](PHOTOS/P2.png)
 
+![P3](PHOTOS/P3.png)
+
+![P4](PHOTOS/P4.png)
 
