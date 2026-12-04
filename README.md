@@ -1,5 +1,30 @@
 # Trace
 
 ## what is Trace
-Trace is a 8 channel logic analyzer connect it to anything from an arduino ,esp,stm,flight controllers which is basically like a pocket oscilloscope
+Trace is a 8 channel logic analyzer connect it to anything from an arduino ,esp,stm,flight controllers which is basically like a pocket oscilloscope using rp 2040
+
+## Back story
+While working on one of my project,I realized how useful it would be to have one of thee cause alot of fuck up takes place either via a nreadboard or a fucked up pin or smtg else cause this exactly happened to me once and wanted to build one on my own and started making it.
+
+## Features
+- RP2040 microcontroller
+- 8 digital input channels
+- Up to 100MS/s target sampling rate
+- 3.3v and 5v logic compatibility
+- USB-C power and data connectivity
+- 2MB external QSPI flash
+- ESD protection
+- PIO and DMA-based signal capture
+- BOOTSEL and RESET buttons
+- Planned pulseView compatibility
+
+## Schematics
+
+
+
+## PCB
+
+
+
+
 
