@@ -18,6 +18,14 @@ While working on one of my project,I realized how useful it would be to have one
 - BOOTSEL and RESET buttons
 - Planned pulseView compatibility
 
+## Instructions
+- Install all the dependencies
+- flash the chip while holding the bootsel and kaboom
+- connect the gnd pins to the gnd of the circuit and the signal to one of the signal channel pin
+- open serial monitor and you can see all the reading
+- to capture send c to capture the readings
+
+  
 ## Schematics
 ![S1](PHOTOS/S1.png)
 
